@@ -10,7 +10,7 @@
 }
 
 .App-header {
-    background-color: #0f0f10;
+    background-color: #0a0a0b;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -21,7 +21,7 @@
 }
 
 .App-link {
-    color: #61dafb;
+    color: #D4A853;
 }
 
 @keyframes App-logo-spin {
@@ -31,4 +31,30 @@
     to {
         transform: rotate(360deg);
     }
+}
+
+/* Smooth scroll for the entire page */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Remove default focus outlines and add custom */
+*:focus {
+    outline: none;
+}
+
+*:focus-visible {
+    outline: 2px solid #D4A853;
+    outline-offset: 2px;
+}
+
+/* Selection color */
+::selection {
+    background: #D4A853;
+    color: #0a0a0b;
+}
+
+::-moz-selection {
+    background: #D4A853;
+    color: #0a0a0b;
 }
