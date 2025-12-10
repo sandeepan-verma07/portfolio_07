@@ -78,7 +78,7 @@ const Hero = () => {
       <div className="relative z-10 max-w-6xl mx-auto px-6 text-center">
         {/* Status Badges */}
         <div
-          className={`flex items-center justify-center gap-4 mb-8 transition-all duration-1000 delay-300 ${
+          className={`flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 mb-8 transition-all duration-1000 delay-300 ${
             loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
           }`}
         >
