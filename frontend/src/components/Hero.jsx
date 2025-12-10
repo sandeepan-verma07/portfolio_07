@@ -41,8 +41,8 @@ const Hero = () => {
         {/* Scan Line */}
         <div className="absolute w-full h-[2px] bg-gradient-to-r from-transparent via-[#00ff88]/30 to-transparent scan-line" />
         
-        {/* Corner HUD Elements */}
-        <div className="absolute top-24 left-6 text-[#00ff88]/60 font-mono text-xs">
+        {/* Corner HUD Elements - Hidden on mobile */}
+        <div className="hidden md:block absolute top-24 left-6 text-[#00ff88]/60 font-mono text-xs">
           <div className="hud-flicker">
             <p>SYS: ONLINE</p>
             <p>LAT: 20.2961°N</p>
@@ -50,7 +50,7 @@ const Hero = () => {
           </div>
         </div>
 
-        <div className="absolute top-24 right-6 text-[#D4A853]/60 font-mono text-xs text-right">
+        <div className="hidden md:block absolute top-24 right-6 text-[#D4A853]/60 font-mono text-xs text-right">
           <div className="hud-flicker">
             <p>RADAR: ACTIVE</p>
             <p>TGT: LOCKED</p>
